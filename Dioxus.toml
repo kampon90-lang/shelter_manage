@@ -1,0 +1,32 @@
+[application]
+
+[web.app]
+
+# HTML title tag content
+title = "task_shelter"
+
+# include `assets` in web platform
+[web.resource]
+
+# Additional CSS style files
+style = []
+
+# Additional JavaScript files
+script = []
+
+[web.resource.dev]
+
+# Javascript code file
+# serve: [dev-server] only
+script = []
+
+[bundle]
+identifier = "com.mycompany"
+publisher = "Your Name"
+icon = ["assets/folder.ico", "assets/folder_icns.icns"]
+short_description = "My Dioxus app"
+
+[bundle.macos]
+minimum_system_version = "10.13"
+signing_identity = "-"   # "-" = ad-hoc, no Apple Developer account needed
+hardened_runtime = false
